@@ -26,7 +26,7 @@ pip install -e .
 Запуск:
 
 ```bash
-test-task load --spreadsheet-id "<YOUR_SPREADSHEET_ID>"
+test-task load --spreadsheet-id "<SPREADSHEET_ID>"
 ```
 
 <YOUR_SPREADSHEET_ID> — это часть ссылки вида:

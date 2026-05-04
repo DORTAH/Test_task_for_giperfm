@@ -29,7 +29,7 @@ pip install -e .
 test-task load --spreadsheet-id "<SPREADSHEET_ID>"
 ```
 
-<YOUR_SPREADSHEET_ID> — это часть ссылки вида:
+<SPREADSHEET_ID> — это часть ссылки вида:
 https://docs.google.com/spreadsheets/d/<ID>/edit
 
 При первом запуске откроется браузер для OAuth, токен сохранится в token.json.
